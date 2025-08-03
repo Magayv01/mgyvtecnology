@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MGYV TECNOLOGY - Seu mundo eletrônico</title>
+    <!-- Adiciona o CDN do Tailwind CSS para estilização rápida -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #1a202c; /* Fundo escuro */
+            color: #e2e8f0; /* Texto claro */
+        }
+        .product-card-bg {
+            background-color: #2d3748; /* Fundo para os cards de produto */
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Seção do Cabeçalho -->
+    <header class="bg-gray-900 shadow-lg sticky top-0 z-50">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <!-- Logo ou nome da empresa -->
+            <a href="#" class="text-2xl font-bold text-white tracking-widest">MGYV TECNOLOGY</a>
+            <!-- Menu de Navegação -->
+            <nav>
+                <ul class="flex space-x-6">
+                    <li><a href="#produtos" class="text-gray-300 hover:text-white transition-colors duration-300 font-medium">Produtos</a></li>
+                    <li><a href="#suporte" class="text-gray-300 hover:text-white transition-colors duration-300 font-medium">Suporte</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Seção Principal - Hero -->
+    <main>
+        <section class="bg-gray-800 text-white py-24 md:py-32">
+            <div class="container mx-auto px-6 text-center">
+                <h1 class="text-4xl md:text-6xl font-bold mb-4 leading-tight">Inovação e Tecnologia ao Seu Alcance</h1>
+                <p class="text-lg md:text-xl text-gray-300 mb-8 max-w-2xl mx-auto">
+                    Explore nossa vasta gama de produtos eletrônicos de ponta, projetados para transformar sua vida digital.
+                </p>
+                <a href="#produtos" class="bg-purple-600 hover:bg-purple-700 text-white font-bold py-3 px-8 rounded-full shadow-lg transition-transform duration-300 transform hover:scale-105">
+                    Ver Produtos
+                </a>
+            </div>
+        </section>
+
+        <!-- Seção de Produtos -->
+        <section id="produtos" class="py-16 md:py-24">
+            <div class="container mx-auto px-6">
+                <h2 class="text-3xl md:text-4xl font-bold text-center mb-12 text-white">Nossos Produtos</h2>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Card de Produto 1 -->
+                    <div class="product-card-bg rounded-xl shadow-lg overflow-hidden p-6 text-center">
+                        <img src="https://placehold.co/400x300/374151/E2E8F0?text=Laptop" alt="Laptop Gamer" class="rounded-lg mb-4 w-full h-48 object-cover">
+                        <h3 class="text-xl font-bold mb-2">Laptop Ultra Gamer</h3>
+                        <p class="text-gray-400 mb-4">Desempenho extremo para seus jogos favoritos. Processador de última geração e placa de vídeo dedicada.</p>
+                        <button class="bg-purple-600 hover:bg-purple-700 text-white font-bold py-2 px-6 rounded-full transition-transform duration-300 transform hover:scale-105">
+                            Comprar
+                        </button>
+                    </div>
+                    <!-- Card de Produto 2 -->
+                    <div class="product-card-bg rounded-xl shadow-lg overflow-hidden p-6 text-center">
+                        <img src="https://placehold.co/400x300/374151/E2E8F0?text=Smartphone" alt="Smartphone Avançado" class="rounded-lg mb-4 w-full h-48 object-cover">
+                        <h3 class="text-xl font-bold mb-2">Smartphone Super Pro</h3>
+                        <p class="text-gray-400 mb-4">Câmera profissional, tela vibrante e bateria que dura o dia todo. Capture a vida em alta definição.</p>
+                        <button class="bg-purple-600 hover:bg-purple-700 text-white font-bold py-2 px-6 rounded-full transition-transform duration-300 transform hover:scale-105">
+                            Comprar
+                        </button>
+                    </div>
+                    <!-- Card de Produto 3 -->
+                    <div class="product-card-bg rounded-xl shadow-lg overflow-hidden p-6 text-center">
+                        <img src="https://placehold.co/400x300/374151/E2E8F0?text=Smartwatch" alt="Smartwatch Esportivo" class="rounded-lg mb-4 w-full h-48 object-cover">
+                        <h3 class="text-xl font-bold mb-2">Smartwatch FitMax</h3>
+                        <p class="text-gray-400 mb-4">Monitore sua saúde, receba notificações e organize sua rotina com estilo e praticidade.</p>
+                        <button class="bg-purple-600 hover:bg-purple-700 text-white font-bold py-2 px-6 rounded-full transition-transform duration-300 transform hover:scale-105">
+                            Comprar
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção de Suporte -->
+        <section id="suporte" class="bg-gray-800 py-16 md:py-24">
+            <div class="container mx-auto px-6">
+                <h2 class="text-3xl md:text-4xl font-bold text-center mb-12 text-white">Precisa de Suporte?</h2>
+                <div class="max-w-lg mx-auto">
+                    <p class="text-center text-gray-300 mb-8">
+                        Preencha o formulário abaixo para entrar em contato com nossa equipe de suporte.
+                        Responderemos o mais breve possível.
+                    </p>
+                    <!-- Formulário de Contato -->
+                    <form class="space-y-6">
+                        <div>
+                            <label for="name" class="block text-sm font-medium text-gray-300">Seu Nome</label>
+                            <input type="text" id="name" name="name" class="mt-1 block w-full rounded-md bg-gray-700 border-transparent focus:border-purple-500 focus:ring-purple-500 text-white" placeholder="Seu nome completo">
+                        </div>
+                        <div>
+                            <label for="email" class="block text-sm font-medium text-gray-300">Seu Email</label>
+                            <input type="email" id="email" name="email" class="mt-1 block w-full rounded-md bg-gray-700 border-transparent focus:border-purple-500 focus:ring-purple-500 text-white" placeholder="seu-email@exemplo.com">
+                        </div>
+                        <div>
+                            <label for="message" class="block text-sm font-medium text-gray-300">Sua Mensagem</label>
+                            <textarea id="message" name="message" rows="4" class="mt-1 block w-full rounded-md bg-gray-700 border-transparent focus:border-purple-500 focus:ring-purple-500 text-white" placeholder="Descreva sua solicitação..."></textarea>
+                        </div>
+                        <div class="text-center">
+                            <button type="submit" class="bg-purple-600 hover:bg-purple-700 text-white font-bold py-3 px-8 rounded-full shadow-lg transition-transform duration-300 transform hover:scale-105">
+                                Enviar Mensagem
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Seção do Rodapé -->
+    <footer class="bg-gray-900 py-8">
+        <div class="container mx-auto px-6 text-center text-gray-400">
+            <p>&copy; 2025 MGYV TECNOLOGY. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
